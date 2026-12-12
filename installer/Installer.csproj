@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The setup runs on .NET Framework 4.8, which ships with Windows 10 and 11, so it can install
+       GhostyNav (and the .NET 10 runtime it needs) on a PC that has neither. Build it with build.ps1,
+       which appends the app to the exe; built on its own it is the uninstaller. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\Assets\GhostyNav.ico</ApplicationIcon>
+    <AssemblyName>GhostyNav-Setup</AssemblyName>
+    <RootNamespace>GhostyNav.Setup</RootNamespace>
+    <Product>GhostyNav</Product>
+    <AssemblyTitle>GhostyNav Setup</AssemblyTitle>
+    <Company>GhostyNav</Company>
+    <Copyright>Copyright (c) 2026 GhostyNav contributors</Copyright>
+    <Version>1.2.0</Version>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <DebugType>none</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.IO.Compression" />
+    <Resource Include="..\docs\ghosty.png" Link="ghosty.png" />
+  </ItemGroup>
+
+</Project>
