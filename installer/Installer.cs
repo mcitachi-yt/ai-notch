@@ -40,7 +40,7 @@ internal static class Installer
     private const string RuntimeUrl = "https://aka.ms/dotnet/10.0/windowsdesktop-runtime-win-x64.exe";
     private const string UninstallKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\GhostyNav";
     private const string RunKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
-    private const string RepoUrl = "https://github.com/TheCidSama/GhostyNav";
+    private const string RepoUrl = "https://github.com/mcitachi-yt/ai-notch";
 
     private static readonly string LocalAppData = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
     public static readonly string InstallDir = Path.Combine(LocalAppData, "Programs", AppName);

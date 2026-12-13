@@ -581,7 +581,7 @@ public partial class SettingsPage : UserControl, IIslandPage, IResizingPage
         UpdateButton.IsEnabled = CheckButton.IsEnabled = true;
     }
 
-    private void OnRepo(object sender, RoutedEventArgs e) => Open("https://github.com/TheCidSama/GhostyNav");
+    private void OnRepo(object sender, RoutedEventArgs e) => Open("https://github.com/mcitachi-yt/ai-notch");
 
     // ---------- Shared ----------
 

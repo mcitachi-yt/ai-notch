@@ -242,7 +242,7 @@
                 <Button DockPanel.Dock="Right" Style="{StaticResource FlatButton}" Height="24" FontSize="11" Padding="10,0"
                         Content="Open" Click="OnRepo" />
                 <StackPanel VerticalAlignment="Center">
-                    <TextBlock Text="github.com/TheCidSama/GhostyNav" Style="{StaticResource RowTitle}" />
+                    <TextBlock Text="github.com/mcitachi-yt/ai-notch" Style="{StaticResource RowTitle}" />
                     <TextBlock Text="Free and open source, MIT license" Style="{StaticResource RowHint}" />
                 </StackPanel>
             </DockPanel>

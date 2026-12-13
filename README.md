@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheCidSama/GhostyNav/releases/latest/download/GhostyNav-Setup.exe"><img src="https://img.shields.io/badge/Download-GhostyNav--Setup.exe-A78BFA?style=for-the-badge" alt="Download GhostyNav-Setup.exe"></a>
+  <a href="https://github.com/mcitachi-yt/ai-notch/releases/latest/download/GhostyNav-Setup.exe"><img src="https://img.shields.io/badge/Download-GhostyNav--Setup.exe-A78BFA?style=for-the-badge" alt="Download GhostyNav-Setup.exe"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheCidSama/GhostyNav/releases/latest"><img src="https://img.shields.io/github/v/release/TheCidSama/GhostyNav?color=a78bfa" alt="Latest release"></a>
+  <a href="https://github.com/mcitachi-yt/ai-notch/releases/latest"><img src="https://img.shields.io/github/v/release/mcitachi-yt/ai-notch?color=a78bfa" alt="Latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-a78bfa" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/RAM-~24%20MB%20idle-2ea44f" alt="About 24 MB of RAM when idle">
@@ -55,8 +55,8 @@ screen, and gets things done. All of that in about 24 MB of memory.
 
 ## Install
 
-1. Download **[GhostyNav-Setup.exe](https://github.com/TheCidSama/GhostyNav/releases/latest/download/GhostyNav-Setup.exe)**
-   from the [latest release](https://github.com/TheCidSama/GhostyNav/releases/latest).
+1. Download **[GhostyNav-Setup.exe](https://github.com/mcitachi-yt/ai-notch/releases/latest/download/GhostyNav-Setup.exe)**
+   from the [latest release](https://github.com/mcitachi-yt/ai-notch/releases/latest).
 2. Run it and click **Install**. Setup:
    - installs GhostyNav just for you, with no admin rights needed
    - adds it to the Start menu and to your **PATH**, so typing `ghostynav` in any new terminal starts it
@@ -273,7 +273,7 @@ mark as private are never saved.
 With the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0):
 
 ```powershell
-git clone https://github.com/TheCidSama/GhostyNav.git
+git clone https://github.com/mcitachi-yt/ai-notch.git
 cd GhostyNav
 dotnet run -c Release
 ```

@@ -17,7 +17,7 @@ public sealed record UpdateInfo(Version Version, string DownloadUrl, string Sha2
 /// </summary>
 public static partial class Updater
 {
-    private const string LatestRelease = "https://api.github.com/repos/TheCidSama/GhostyNav/releases/latest";
+    private const string LatestRelease = "https://api.github.com/repos/mcitachi-yt/ai-notch/releases/latest";
     private const string AssetName = "GhostyNav-Setup.exe";
 
     public static Version Current { get; } = Assembly.GetExecutingAssembly().GetName().Version is { } v
