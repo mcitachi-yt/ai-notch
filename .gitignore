@@ -9,3 +9,8 @@ publish/
 *.log
 # App data (settings, encrypted keys) lives in %LOCALAPPDATA%\GhostyNav and must never be committed
 *.dat
+# Python bytecode from the bundled JARVIS tools
+__pycache__/
+*.pyc
+# A user's own Gemini key for the bundled JARVIS document/flight tools
+jarvis/config/api_keys.json

@@ -151,6 +151,33 @@ on chosen days, or every few minutes. You can see and delete every routine in Se
 
 **Prefer other keys?** Choose <kbd>Ctrl</kbd>+<kbd>Win</kbd> or <kbd>Alt</kbd>+<kbd>Win</kbd> in Settings.
 
+## Desktop tools
+
+Past the built-in commands, GhostyNav can use the desktop tools of **JARVIS
+(Mark-LVIII)** by [FatihMakes](https://github.com/FatihMakes/Mark-LVIII): a real
+browser, the pointer and keyboard, windows, files, PDFs and Word documents,
+system settings, flight search, weather, and game updates. They ship under
+`jarvis/`, so a plain clone works with no second download; the attribution and
+licence are in [jarvis/NOTICE.md](jarvis/NOTICE.md).
+
+They need [Python 3.10+](https://www.python.org/downloads/) on `PATH` with the
+packages they use — `playwright` (and `python -m playwright install chromium` for
+browsing), `pyautogui`, `pygetwindow`, `pywin32`, `pycaw`, `comtypes`,
+`send2trash`, `pyperclip`, `pillow`, `pdfplumber`, `PyPDF2`, `python-docx`,
+`numpy`, `mss`, `psutil`, `httpx`, `requests` and `pyyaml`. Without Python, or
+without a package, the tools that need it simply aren't offered; the rest of
+GhostyNav is unaffected, and nothing runs while the notch is idle.
+
+The document and flight tools read their own Gemini key from
+`jarvis/config/api_keys.json`:
+
+```json
+{ "gemini_api_key": "your key" }
+```
+
+That file is git-ignored. These tools do as they're asked without their own
+confirmation card, so point them at what you mean.
+
 ## The notch
 
 ### Closed
@@ -260,6 +287,12 @@ that runs or redraws while the notch is idle.
 ## License
 
 GhostyNav is released under the [MIT License](LICENSE).
+
+The desktop tools under `jarvis/` are JARVIS (Mark-LVIII) by
+[FatihMakes](https://github.com/FatihMakes/Mark-LVIII), used unchanged under
+CC BY-NC 4.0 — attribution and the full licence are in
+[jarvis/NOTICE.md](jarvis/NOTICE.md) and `jarvis/LICENSE`. That licence covers
+non-commercial use only, so those files are not MIT and cannot be sold.
 
 The Night Light toggle uses the registry format worked out by
 [nightlight-cli](https://github.com/nathanbabcock/nightlight-cli), and weather comes from

@@ -26,8 +26,13 @@ import sys
 import traceback
 from pathlib import Path
 
-# The JARVIS checkout. GHOSTYNAV_JARVIS_ROOT wins so a moved copy needs no edit.
-_DEFAULT_ROOT = Path(os.environ.get("USERPROFILE", str(Path.home()))) / "Downloads" / "Mark-LVIII-main" / "Mark-LVIII-main"
+# Where the JARVIS tools live. GHOSTYNAV_JARVIS_ROOT wins so a moved copy needs
+# no edit. Otherwise the copy bundled next to this script (jarvis\, shipped with
+# the app) is used, and a Mark-LVIII checkout in Downloads only as a fallback.
+_SCRIPT_DIR = Path(__file__).resolve().parent
+_BUNDLED_ROOT = _SCRIPT_DIR / "jarvis"
+_CHECKOUT_ROOT = Path(os.environ.get("USERPROFILE", str(Path.home()))) / "Downloads" / "Mark-LVIII-main" / "Mark-LVIII-main"
+_DEFAULT_ROOT = next((p for p in (_BUNDLED_ROOT, _CHECKOUT_ROOT) if (p / "actions").is_dir()), _CHECKOUT_ROOT)
 MARK_ROOT = Path(os.environ.get("GHOSTYNAV_JARVIS_ROOT", str(_DEFAULT_ROOT)))
 
 # Only the tools the notch cannot already do itself. open_app, web_search,
